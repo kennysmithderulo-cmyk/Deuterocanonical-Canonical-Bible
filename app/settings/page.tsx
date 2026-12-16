@@ -1,6 +1,4 @@
-export const dynamic = 'force-dynamic';
 "use client";
-
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { Button } from "@/components/ui/button";

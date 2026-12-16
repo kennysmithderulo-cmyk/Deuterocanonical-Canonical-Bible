@@ -33,4 +33,9 @@ yarn-error.log*
 next-env.d.ts
 
 # Supabase CLI (if used)
-.supabase/wrappers
+.supabase/wrappers.env*
+node_modules/
+dist/
+.env*
+*.log
+__pycache__/
